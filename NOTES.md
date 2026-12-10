@@ -1,7 +1,8 @@
-## Fishing Diary 1.0.8
+## Fishing Diary 1.0.9
 
-- The map now opens zoomed out, showing the area around you (about 70 km across, with towns, roads, rivers and lakes) instead of a blank street-level view.
-- Tapping My location zooms in closer: to street level with the online or imported street maps or a detail pack, otherwise as far as the offline map has detail.
+- The freshwater fish atlas has pictures for 59 more species, drawings first and photos where no free drawing exists, each credited with its artist, licence and source.
+- 11 species now have plain English names, including Windermere charr, Lonsdale's charr, Iberian barbel and Italian chub.
+- 42 missing Diet and Spawning sections filled in for species anglers are likely to meet.
 
 Fishing Diary is a private catch diary, fishing map and European freshwater fish atlas. No adverts, no tracking, no account. Android 11 or later.
 
