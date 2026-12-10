@@ -1,13 +1,8 @@
-## Fishing Diary 1.0.7
+## Fishing Diary 1.0.8
 
-The first release on torusapps.com.
+- The map now opens zoomed out, showing the area around you (about 70 km across, with towns, roads, rivers and lakes) instead of a blank street-level view.
+- Tapping My location zooms in closer: to street level with the online or imported street maps or a detail pack, otherwise as far as the offline map has detail.
 
-- A private catch diary: log catches with species, weight in lb and oz or kg, length, up to 16 photos, bait, rig and notes, and keep trips and blank sessions with their conditions.
-- Personal bests, catches per hour and catch patterns by species, venue, bait, season and time of day.
-- An offline fishing map for your catch and trip pins, with detail packs, imported MBTiles street maps and an optional online OpenStreetMap.
-- A European freshwater atlas of 697 species with a visual identification key, side-by-side comparisons and cited sources.
-- Encrypted backups, CSV export and an optional diary lock.
-
-Fishing Diary has no adverts, no tracking and no account. Android 11 or later.
+Fishing Diary is a private catch diary, fishing map and European freshwater fish atlas. No adverts, no tracking, no account. Android 11 or later.
 
 Download FishingDiary.apk below, or from https://torusapps.com/fishing-diary/
